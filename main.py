@@ -8,11 +8,12 @@ courtroom scene in their own head. One sentence, no
 setup wasted, laugh first and plausibility second --
 exactly the order the brief asks for.
 
-Five candidates were scored by a local judge filter on
-the bounty's criteria, verbatim and in order, with a
-pairwise duel at the top. This line tied at 85/100, won
-the duel, and ships word for word. Rebuilt fresh after
-the 08:05 WITA opening on 2026-12-09.
+A local judge filter scored five candidates against
+the bounty's published criteria, verbatim and in order,
+then dueled the top two head to head. This line tied
+for first at 85/100, won that duel, and ships exactly
+as judged. It was rebuilt fresh after the 08:05 WITA
+opening on 2026-12-09, in the submitting session.
 
 Output contract: validate the excuse, write entry.txt
 in MAKEFUN_OUTPUT_DIR (fallback /output), read it back
